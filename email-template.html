@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Powered by Prayer</title>
+  <script type="text/javascript">
+    (function () {
+      var ATL_TZ = "America/New_York";
+
+      function atlantaWeekdayIndex(date) {
+        var shortDay = new Intl.DateTimeFormat("en-US", {
+          timeZone: ATL_TZ,
+          weekday: "short"
+        }).format(date);
+        var map = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+        return map[shortDay];
+      }
+
+      function formatAtlantaTuesday() {
+        var now = new Date();
+        var weekday = atlantaWeekdayIndex(now);
+        var targetOffsetDays = (2 - weekday + 7) % 7; // 2 = Tuesday
+        var targetDate = new Date(now.getTime() + targetOffsetDays * 24 * 60 * 60 * 1000);
+
+        var weekdayText = new Intl.DateTimeFormat("en-US", {
+          timeZone: ATL_TZ,
+          weekday: "long"
+        }).format(targetDate).toUpperCase();
+        var monthText = new Intl.DateTimeFormat("en-US", {
+          timeZone: ATL_TZ,
+          month: "long"
+        }).format(targetDate).toUpperCase();
+        var dayNumber = new Intl.DateTimeFormat("en-US", {
+          timeZone: ATL_TZ,
+          day: "numeric"
+        }).format(targetDate);
+        var yearNumber = new Intl.DateTimeFormat("en-US", {
+          timeZone: ATL_TZ,
+          year: "numeric"
+        }).format(targetDate);
+
+        return weekdayText + ", " + monthText + " " + dayNumber + ", " + yearNumber;
+      }
+
+      function applyDate() {
+        var nodes = document.querySelectorAll("[data-auto-date]");
+        for (var i = 0; i < nodes.length; i++) {
+          nodes[i].textContent = formatAtlantaTuesday();
+        }
+      }
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", applyDate);
+      } else {
+        applyDate();
+      }
+    })();
+  </script>
+</head>
+<body style="margin:0;padding:0;background:#f3f2ef;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f3f2ef;">
+    <tr>
+      <td align="center" style="padding:20px 10px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:640px;background:#ffffff;border-radius:14px;overflow:hidden;border:1px solid #e5e5e5;">
+
+          <tr>
+            <td style="padding:20px 24px 10px 24px;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;">
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td valign="middle">
+                    <img src="https://storage.googleapis.com/msgsndr/CS4NGSgWYVqwkUR4I0Zh/media/69615410cef10154ccb18495.png" width="40" height="40" alt="PXP Logo" style="display:block;border:0;outline:none;text-decoration:none;width:40px !important;max-width:40px !important;min-width:40px !important;height:40px !important;max-height:40px !important;" />
+                  </td>
+                  <td valign="middle" style="padding-left:10px;font-size:12px;line-height:1.2;letter-spacing:0.3px;color:#2b2b2b;font-weight:600;">
+                    Powered by Prayer
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <tr>
+            <td style="padding:8px 28px 0 28px;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;color:#1f1f1f;text-align:left;">
+              <h1 style="margin:0;font-size:28px;line-height:1.24;font-weight:600;">The R's of Transformation</h1>
+            </td>
+          </tr>
+
+          <tr>
+            <td style="padding:10px 28px 0 28px;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;color:#6f6f6f;font-size:13px;line-height:1.5;">
+              Date: <span data-auto-date>TUESDAY, MARCH 31, 2026</span>
+            </td>
+          </tr>
+
+          <tr>
+            <td style="padding:12px 28px 0 28px;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;color:#2f2f2f;font-size:16px;line-height:1.7;">
+              Hello Prayer Warriors,<br /><br />
+              Join us as Prophetess Shantal Long shares a powerful message, <strong>"The R's of Transformation,"</strong> and experience how God moves when we open our hearts to Him.<br /><br />
+              We are going live today at <strong>7:30 AM</strong> on all our social media platforms. If you're in need of encouragement, renewal, or a fresh word, this is for you.
+            </td>
+          </tr>
+
+          <tr>
+            <td align="left" style="padding:18px 28px 8px 28px;">
+              <a id="latest-video-button" href="https://www.youtube.com/watch?v=RSaNF7BKJns" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#1f1f1f;color:#ffffff;text-decoration:none;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;">Watch Latest Upload</a>
+            </td>
+          </tr>
+
+          <tr>
+            <td align="center" style="padding:8px 28px 4px 28px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:360px;border:1px solid #e5e5e5;border-radius:10px;background:#f8f8f8;">
+                <tr>
+                  <td style="padding:0;">
+                    <a id="latest-video-link-image" href="https://www.youtube.com/watch?v=RSaNF7BKJns" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:#1f1f1f;display:block;">
+                      <img id="latest-video-thumb" src="https://img.youtube.com/vi/RSaNF7BKJns/hqdefault.jpg" width="360" alt="Watch YouTube live upload" style="display:block;width:100%;max-width:360px;height:auto;border:0;border-top-left-radius:10px;border-top-right-radius:10px;" />
+                    </a>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:10px 12px;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;text-align:left;background:#f8f8f8;border-top:1px solid #e5e5e5;border-bottom-left-radius:10px;border-bottom-right-radius:10px;">
+                    <a id="latest-video-link-title" href="https://www.youtube.com/watch?v=RSaNF7BKJns" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:#1f1f1f;display:block;">
+                      <span style="display:inline-block;background:#b08968;color:#ffffff;font-size:10px;line-height:1;font-weight:700;padding:6px 8px;border-radius:999px;vertical-align:middle;">PLAY</span>
+                      <span id="latest-video-title" style="display:inline-block;padding-left:8px;font-size:13px;line-height:1.4;font-weight:600;vertical-align:middle;">🔥 Friday Faith Call 🔥</span>
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <tr>
+            <td id="latest-video-date" align="center" style="padding:2px 28px 0 28px;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:12px;line-height:1.4;color:#c63b3b;font-style:italic;">
+              Uploaded on April 11, 2026</td>
+          </tr>
+
+          <tr>
+            <td style="padding:12px 28px 0 28px;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;color:#2f2f2f;font-size:16px;line-height:1.6;font-weight:600;">
+              Follow Us
+            </td>
+          </tr>
+
+          <tr>
+            <td style="padding:8px 28px 0 28px;">
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td style="padding:0 8px 0 0;">
+                    <a href="https://www.facebook.com/poweredxprayer/" target="_blank" rel="noopener noreferrer" style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#1877f2;color:#ffffff;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:15px;font-weight:700;text-decoration:none;border-radius:50%;">f</a>
+                  </td>
+                  <td style="padding:0 8px 0 0;">
+                    <a href="https://www.instagram.com/thepoweredxprayer/" target="_blank" rel="noopener noreferrer" style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#e1306c;color:#ffffff;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:12px;font-weight:700;text-decoration:none;border-radius:50%;">IG</a>
+                  </td>
+                  <td style="padding:0 8px 0 0;">
+                    <a href="https://www.youtube.com/@PoweredXPrayers?sub_confirmation=1" target="_blank" rel="noopener noreferrer" style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#ff0000;color:#ffffff;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:12px;font-weight:700;text-decoration:none;border-radius:50%;">YT</a>
+                  </td>
+                  <td style="padding:0 8px 0 0;">
+                    <a href="https://www.tiktok.com/@poweredbyprayer7" target="_blank" rel="noopener noreferrer" style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#000000;color:#ffffff;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:10px;font-weight:700;text-decoration:none;border-radius:50%;">TT</a>
+                  </td>
+                  <td>
+                    <a href="https://square.link/u/N8O3IZOr" target="_blank" rel="noopener noreferrer" style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#b08968;color:#ffffff;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:12px;font-weight:700;text-decoration:none;border-radius:50%;">&#10084;</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <tr>
+            <td style="padding:16px 28px 0 28px;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;color:#2f2f2f;font-size:16px;line-height:1.7;">
+              We'd love for you to invite your friends and loved ones to join us as well.<br /><br />
+              We are truly grateful for everyone who has given and for those who continue to support the ministry - your generosity is a blessing.
+            </td>
+          </tr>
+
+          <tr>
+            <td style="padding:18px 24px 0 24px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #e5e5e5;border-radius:12px;background:#f8f8f8;">
+                <tr>
+                  <td style="padding:14px 14px 8px 14px;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;color:#1f1f1f;font-size:17px;line-height:1.4;font-weight:600;">
+                    Shop
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:0 14px 12px 14px;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;color:#5f5f5f;font-size:14px;line-height:1.7;">
+                    Explore faith-inspired products and ministry resources designed to encourage your prayer journey.
+                  </td>
+                </tr>
+                <tr>
+                  <td align="left" style="padding:0 14px 14px 14px;">
+                    <a href="https://go.poweredxprayers.com/shop" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#1f1f1f;color:#ffffff;text-decoration:none;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;padding:10px 16px;border-radius:8px;">Visit Shop</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <tr>
+            <td style="padding:18px 24px 0 24px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #e5e5e5;border-radius:12px;">
+                <tr>
+                  <td style="padding:14px 14px 8px 14px;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;color:#1f1f1f;font-size:17px;line-height:1.4;font-weight:600;">
+                    For those who feel led to support
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:0 14px 14px 14px;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;color:#5f5f5f;font-size:14px;line-height:1.7;">
+                    • Square:
+                    <a href="https://square.link/u/N8O3IZOr" target="_blank" rel="noopener noreferrer" style="color:#b08968;text-decoration:underline;">https://square.link/u/N8O3IZOr</a><br />
+                    • Cash App: <strong>$poweredxprayer</strong> -
+                    <a href="https://cash.app/$poweredxprayer?qr=1" target="_blank" rel="noopener noreferrer" style="color:#b08968;text-decoration:underline;">https://cash.app/$poweredxprayer?qr=1</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="left" style="padding:0 14px 14px 14px;">
+                    <a href="https://square.link/u/N8O3IZOr" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#b08968;color:#ffffff;text-decoration:none;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;padding:10px 18px;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,0.12);line-height:1;">&#10084;&nbsp;Donate</a>
+                    &nbsp;
+                    <a href="https://cash.app/$poweredxprayer?qr=1" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#ffffff;color:#b08968;text-decoration:none;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;padding:9px 13px;border:1px solid #b08968;border-radius:8px;">Give via Cash App</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <tr>
+            <td style="padding:18px 28px 20px 28px;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;color:#2f2f2f;font-size:16px;line-height:1.7;">
+              Blessings,<br />
+              Powered X Prayer Team
+            </td>
+          </tr>
+
+          <tr>
+            <td style="padding:20px 24px 20px 24px;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;color:#6f6f6f;font-size:12px;line-height:1.7;text-align:center;background:#f8f8f8;">
+              Powered by Prayer<br />
+              <a href="https://www.facebook.com/poweredxprayer/" target="_blank" rel="noopener noreferrer" style="color:#b08968;text-decoration:underline;">Facebook</a>
+              &nbsp;|&nbsp;
+              <a href="https://www.instagram.com/thepoweredxprayer/" target="_blank" rel="noopener noreferrer" style="color:#b08968;text-decoration:underline;">Instagram</a>
+              &nbsp;|&nbsp;
+              <a href="https://www.youtube.com/@PoweredXPrayers?sub_confirmation=1" target="_blank" rel="noopener noreferrer" style="color:#b08968;text-decoration:underline;">YouTube</a>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
